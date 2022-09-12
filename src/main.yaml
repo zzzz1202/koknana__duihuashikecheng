@@ -45,7 +45,7 @@ $schema: Dialog
           'sec-ch-ua-mobile': '?0',
           'sec-ch-ua-platform': '"Windows"',
           }
-          word = input('你想输入的hua')
+          word = input('你想输入的话')
           data = {
           'text': '%20%E9%96%A2%E8%A5%BF%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF',
           'mode': '0',
