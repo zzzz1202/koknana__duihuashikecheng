@@ -56,7 +56,8 @@ $schema: Dialog
           print(respones.json())
 
           word_dicts = response.json()['tokens']
-          a
+          
+          audio
 
     - 发言:
         谁: 毛毛
