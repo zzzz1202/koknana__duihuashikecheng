@@ -77,6 +77,5 @@ $schema: Dialog
         - 调用: 目录
         - 沙盒:
             代码: |
-            沙盒类型: normal
-  
+            
     
