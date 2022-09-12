@@ -58,7 +58,7 @@ $schema: Dialog
           word_dicts = response.json()['tokens']
           
           audio_hidden = ' '
-          words_click_u = '<id>'
+          words_click_u = '<idv>'
 
     - 发言:
         谁: 毛毛
