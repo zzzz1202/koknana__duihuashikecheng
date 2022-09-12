@@ -27,15 +27,7 @@ $schema: Dialog
     - 沙盒:
         代码: |
           import requests
-
-          cookies = {
-          '__utmz': '97291215.1662373801.2.2.utmcsr=cn.bing.com|utmccn=(referral)|utmcmd=referral|utmcct=/',
-          '__utma': '97291215.1001906230.1652676385.1662978565.1662989944.4',
-          '__utmc': '97291215',
-          '__utmt': '1',
-          '__utmb': '97291215.1.10.1662989944',
-          }
-
+          
           headers = {
           'Accept': '*/*',
           'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6',
