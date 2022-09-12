@@ -60,7 +60,7 @@ $schema: Dialog
           }
 
           response = requests.post('https://www.atilika.org/kuromoji/rest/tokenizer/tokenize', cookies=cookies, headers=headers, data=data)
-          print(res)
+          print(respones.)
 
     - 发言:
         谁: 毛毛
