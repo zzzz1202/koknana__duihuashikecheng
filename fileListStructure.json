@@ -1,1 +1,1 @@
-{"fileList":[{"id":"[0]","name":"main","type":"yaml","content":"$schema: Dialog\n\n对话:\n  标题: 分词自动化课件设计的辅助程序-操作指南\n  大纲列表:\n    - 标题: 1. 序言\n      等级: 1\n    - 标题: 2. 利用课灵沙盒功能运行分词代码\n      等级: 1\n\n      \n\n","path":"main.yaml","isSave":false,"unfold":false}],"customOrderSwitch":false}
+{"fileList":[{"id":"[0]","name":"main","type":"yaml","content":"$schema: Dialog\n\n对话:\n  标题: 分词自动化课件设计的辅助程序-操作指南\n  大纲列表:\n    - 标题: 1. 序言\n      等级: 1\n    - 标题: 2. 利用课灵沙盒功能运行分词代码\n      等级: 1\n\n      \n\n","path":"main.yaml","isSave":true,"unfold":false}],"customOrderSwitch":false}
