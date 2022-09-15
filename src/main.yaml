@@ -7,7 +7,7 @@ $schema: Dialog
     - 姓名:  
       地址: 
     - 姓名: 
-      方向: right   #定位该人物为右侧弹出
+      方向: right
       地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
                  
                  
