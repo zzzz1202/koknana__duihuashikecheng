@@ -1,15 +1,15 @@
 {
-  "input": "src",
+  "name": "分词自动化课件设计的辅助程序-操作指南",
+  "description": "",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
   "system": {
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
-  },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "对话式课程",
-  "description": ""
+  }
 }
