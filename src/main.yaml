@@ -130,7 +130,7 @@ $schema: Dialog
           我们先创建一个沙盒，将我们的代码粘贴进去
           还有需要注意的点
         - |
-                    <img src="https://riyutool.com/kanjisvg/03042.svg" height="200" width="200">
+                    <img src="="200">
     
     - 沙盒:
         代码: |
