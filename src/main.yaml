@@ -175,7 +175,7 @@ $schema: Dialog
           words_click_u += '<u onclick="%s.play()">%s</u>\n' % (sin_word, sin_word)
 
     - 发言：
-        谁： 我  
+        谁：   
         说：
          - |
           
