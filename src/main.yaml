@@ -22,7 +22,7 @@ $schema: Dialog
       地址:https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
 
   内容：
-    - 大纲
+    - 大纲:
       - 标题:1. 分词自动化课件设计的辅助程序-操作指南
         等级:1 
 
